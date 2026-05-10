@@ -1,0 +1,9 @@
+invoice_no,client_name,client_salutation,amount,currency,due_date,contact_email,follow_up_count,days_overdue,payment_link,finance_manager
+INV-2024-001,Rajesh Kapoor,Mr. Kapoor,45000,₹,15-05-2026,rajesh.kapoor@example.com,0,0,https://pay.example.com/INV-2024-001,Lokesh Reddy
+INV-2024-002,Sunita Mehta,Ms. Mehta,128500,₹,18-05-2026,sunita.mehta@techsol.in,0,0,https://pay.example.com/INV-2024-002,Lokesh Reddy
+INV-2024-003,Arjun Enterprises,Mr. Arjun,75000,₹,20-05-2026,accounts@arjunent.com,0,0,https://pay.example.com/INV-2024-003,Lokesh Reddy
+INV-2024-004,Preethi Nair,Ms. Nair,22000,₹,22-05-2026,preethi.nair@nairco.com,0,0,https://pay.example.com/INV-2024-004,Lokesh Reddy
+INV-2024-005,Vikram Solutions Pvt Ltd,Dear Team,310000,₹,25-05-2026,finance@vikramsol.com,0,0,https://pay.example.com/INV-2024-005,Lokesh Reddy
+INV-2024-006,Ananya Shah,Ms. Shah,55000,₹,28-05-2026,ananya.shah@shahgroup.in,0,0,https://pay.example.com/INV-2024-006,Lokesh Reddy
+INV-2024-007,Deepak Constructions,Mr. Deepak,890000,₹,30-05-2026,deepak@dconstructions.com,0,0,https://pay.example.com/INV-2024-007,Lokesh Reddy
+INV-2024-008,Lokesh Reddy,Mr. Lokesh,18500,₹,01-05-2026,lokeshreddy8769@gmail.com,2,9,https://pay.example.com/INV-2024-008,Lokesh Reddy

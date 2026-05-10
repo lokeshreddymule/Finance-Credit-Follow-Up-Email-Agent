@@ -1,0 +1,14 @@
+{
+  "run_timestamp": null,
+  "dry_run": true,
+  "total_records": 0,
+  "emails_generated": [],
+  "escalations": [],
+  "errors": [],
+  "summary": {
+    "emails_generated": 0,
+    "escalations_flagged": 0,
+    "errors": 0,
+    "stage_breakdown": {}
+  }
+}
